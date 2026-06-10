@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mitch!</title>
+    <!-- Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;700&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffe6f2 0%, #ffccf2 100%);
+            color: #444;
+            overflow-x: hidden;
+            text-align: center;
+        }
+
+        /* Falling Emojis Animation */
+        .emoji {
+            position: fixed;
+            top: -50px;
+            font-size: 2rem;
+            pointer-events: none;
+            z-index: 9999;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        /* Color Changing Animation */
+        @keyframes colorShift {
+            0% { color: #ff007f; }
+            25% { color: #8a2be2; }
+            50% { color: #00ced1; }
+            75% { color: #ff8c00; }
+            100% { color: #ff007f; }
+        }
+
+        .bday-text {
+            animation: colorShift 3s infinite;
+            font-weight: bold;
+        }
+
+        header {
+            padding: 50px 20px;
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(5px);
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            margin: 0;
+        }
+
+        .mitch-photo {
+            width: 90%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin: 20px auto;
+            border: 5px solid white;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .funny-quote {
+            font-size: 1.5rem;
+            font-weight: bold;
+            background: #fff;
+            padding: 15px;
+            display: inline-block;
+            border-radius: 50px;
+            margin: 20px 0;
+            border: 2px dashed #ff007f;
+        }
+
+        .flower-section {
+            font-size: 2.5rem;
+            letter-spacing: 10px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .social-btn {
+            text-decoration: none;
+            font-size: 2rem;
+            transition: transform 0.3s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: inherit;
+        }
+
+        .social-btn:hover { transform: scale(1.2); }
+        .social-btn span { font-size: 0.8rem; font-weight: bold; margin-top: 5px; }
+        .fa-whatsapp { color: #25D366; }
+        .fa-instagram { color: #E1306C; }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        footer {
+            padding: 60px 20px;
+            background: #333;
+            color: white;
+            margin-top: 50px;
+        }
+
+        .credits {
+            margin-top: 20px;
+            font-style: italic;
+            opacity: 0.8;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="bday-text">HAPPY BIRTHDAY MITCH</h1>
+        <p>Cheers to 19 Years of Excellence!</p>
+        <!-- Photo 1 -->
+        <img src="https://images.squarespace-cdn.com/content/v1/5713df8301dbae20a06c8672/1718042457815-5I4V6H7A5XW5F6I6N4T5/IMG_5744.jpg" alt="Mitchell" class="mitch-photo">
+    </header>
+
+    <section id="intro">
+        <div class="card">
+            <h2 class="bday-text">Who is Mitchell?</h2>
+            <p>Today, 10th June 2026, we celebrate a truly special soul. Born in 2007, Mitchell (or as we love to call her, <b>Mitch</b>) has grown into a cool, admirable, and absolutely wonderful friend. She brings light into every room she enters!</p>
+            <div class="funny-quote">Zeeka pole pole kamamii 😁😂</div>
+        </div>
+    </section>
+
+    <section id="wishes">
+        <h2 class="bday-text">Birthday Wishes</h2>
+        <div class="card">
+            <p>"May your 19th year be as bright and beautiful as your smile. You deserve all the happiness in the world. Keep being the admirable person you are!"</p>
+            <p>🌟 🎂 🎈 🎁 🎊</p>
+        </div>
+        <!-- Photo 2 PlaceHolder -->
+        <img src="https://images.squarespace-cdn.com/content/v1/5713df8301dbae20a06c8672/1718042457815-5I4V6H7A5XW5F6I6N4T5/IMG_5744.jpg" alt="Mitch" class="mitch-photo" style="width: 200px;">
+    </section>
+
+    <section class="flower-section">
+        <h2 class="bday-text">Flowers for the Birthday Queen</h2>
+        🌸 🌺 🌻 🌹 🌷 🌼 💐
+        <br>
+        🥰 ❤️ ✨ 💖 🌈 🦋 🍭
+        <p style="font-size: 1.2rem; letter-spacing: normal;">Wishing you a day filled with laughter and love!</p>
+    </section>
+
+    <section id="gallery">
+        <h2 class="bday-text">Mitch's Moments</h2>
+        <div class="gallery">
+            <!-- Add more photo links here -->
+            <img src="https://images.squarespace-cdn.com/content/v1/5713df8301dbae20a06c8672/1718042457815-5I4V6H7A5XW5F6I6N4T5/IMG_5744.jpg" alt="Mitch Photo">
+            <img src="https://images.squarespace-cdn.com/content/v1/5713df8301dbae20a06c8672/1718042457815-5I4V6H7A5XW5F6I6N4T5/IMG_5744.jpg" alt="Mitch Photo">
+        </div>
+    </section>
+
+    <footer>
+        <h2 class="bday-text" style="color: white !important;">HAPPY BIRTHDAY MITCH</h2>
+        <p>Connect with the Birthday Girl:</p>
+        
+        <div class="social-links">
+            <a href="https://wa.me/254726242303" class="social-btn">
+                <i class="fab fa-whatsapp"></i>
+                <span>WhatsApp</span>
+            </a>
+            <a href="https://www.instagram.com/moonwa254?igsh=YzljYTk1ODg3Zg==" class="social-btn">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+        </div>
+
+        <div style="margin-top: 40px;">
+            <h3>Birthday wishes from Smith, Duvey and Nenita</h3>
+            <p style="font-size: 1.5rem;">Always feel loved ❤️</p>
+            <div class="credits">Made with ❣️ by Reagan Smith</div>
+        </div>
+    </footer>
+
+    <script>
+        function createEmoji() {
+            const emojis = ['🎂', '🎉', '🎈', '❤️', '🌸', '✨', '💖', '🎁', '🥳'];
+            const colors = ['#ff007f', '#8a2be2', '#00ced1', '#ff8c00', '#ff1493'];
+            
+            const emojiEl = document.createElement('div');
+            emojiEl.classList.add('emoji');
+            emojiEl.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+            
+            emojiEl.style.left = Math.random() * 100 + "vw";
+            emojiEl.style.animationDuration = Math.random() * 3 + 2 + "s";
+            emojiEl.style.color = colors[Math.floor(Math.random() * colors.length)];
+            
+            document.body.appendChild(emojiEl);
+
+            setTimeout(() => {
+                emojiEl.remove();
+            }, 5000);
+        }
+
+        setInterval(createEmoji, 300);
+    </script>
+</body>
+</html>
